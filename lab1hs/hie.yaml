@@ -1,0 +1,6 @@
+cradle:
+  direct:
+    arguments:
+      - -i.
+      - Lab1.hs
+      - runLab1.hs
